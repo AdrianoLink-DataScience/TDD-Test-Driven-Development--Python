@@ -1,0 +1,16 @@
+# Bytecode Python
+__pycache__/
+*.py[cod]
+
+# Artefatos de Teste e Cobertura (Não versione isso!)
+.coverage
+.coverage.*
+coverage.xml
+report.xml
+htmlcov/
+.pytest_cache/
+
+# Ambientes virtuais
+venv/
+env/
+.env
